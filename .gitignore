@@ -1,0 +1,16 @@
+# Derleme çıktıları
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.a
+
+# Uygulama verileri (kişisel)
+fittrack_data/
+
+# IDE
+.vscode/
+.idea/
+.vs/
+.DS_Store
